@@ -65,6 +65,7 @@ This is a curated & **opinionated** collection of 3rd party tools for startups. 
 - [Bolt](https://bolt.com) - One click checkout
 - [Paymob](https://paymob.com) - Egyptian payment provider
 - [Paytabs](https://site.paytabs.com) - Egyptian payment provider
+- [IMBA Wallet](https://imbawallet.com) - Global crypto-funded virtual Visa/Mastercard cards (Apple/Google Pay), travel eSIMs, and B2B Ed25519 Agent API/MCP
   
 ## Documentation
 - ★ [Docusaurus](https://docusaurus.io/) - Open-source documentation websites
