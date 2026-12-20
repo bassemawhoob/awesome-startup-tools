@@ -35,6 +35,7 @@ This is a curated & **opinionated** collection of 3rd party tools for startups. 
 
 ## AI
 - ★ [Rows](https://rows.com) - AI-powered sheets alternative
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Content and SEO
 - ★ [Netlify CMS](https://www.netlifycms.org) - Open-source content management for your Git workflow
