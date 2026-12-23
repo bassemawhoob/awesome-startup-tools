@@ -98,6 +98,7 @@ This is a curated & **opinionated** collection of 3rd party tools for startups. 
 - [Intercom](https://intercom.com) - Knowledge base, help center & support
 - [Crisp](https://crisp.chat) - Live chat & support
 - [Groove](https://www.groovehq.com) - Helpdesk
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email/mobile enrichment, multichannel sequences, and 2-way Attio/HubSpot CRM sync
 
 ## Data Collection and Analytics 
 - ★ [Segment](https://segment.io) - Events & data collection
