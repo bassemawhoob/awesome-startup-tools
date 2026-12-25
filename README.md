@@ -213,6 +213,7 @@ This is a curated & **opinionated** collection of 3rd party tools for startups. 
 - [ProductHunt](https://producthunt.com) - Share your new product with the world
 - [Teachable](https://teachable.com) - For managing online courses
 - [Linktree](https://linktree.com) - Social media reference landing page
+- [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents
 - [Znaplink](https://www.znaplink.com) - Linktree alternative
 - [Gumroad](https://gumroad.com) - One page product checkout
 - [Sellfy](https://sellfy.com) - Sell merchandise or digital products
