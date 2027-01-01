@@ -137,6 +137,7 @@ This is a curated & **opinionated** collection of 3rd party tools for startups. 
 - [Qualtrics](https://qualtrics.com) - Building user surveys
 - [Mopinion](https://mopinion.com) - Conversational feedback
 - [Productlane](https://productlane.com/) - Roadmap
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier available).
 
 ## User Engagement
 - ★ [Braze](https://braze.com)
