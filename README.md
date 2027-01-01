@@ -196,6 +196,7 @@ This is a curated & **opinionated** collection of 3rd party tools for startups. 
 - [Idevaffiliate](https://www.idevdirect.com) 
 - [Impact](https://www.impact.com) 
 - [Partnerstack](https://partnerstack.com)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [Friendbuy](https://www.friendbuy.com) - Referral & loyalty programs
 
 ## Logging and Monitoring
